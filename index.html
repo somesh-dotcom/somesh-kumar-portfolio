@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Derangula Somesh Kumar | Full-Stack Developer & Business Analyst</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    code, pre { font-family: 'Fira Code', monospace; }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-indigo-500 selection:text-white">
+
+  <!-- Navigation -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#hero" class="text-xl font-bold tracking-tight text-white flex items-center gap-2">
+        <span class="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center font-mono text-sm text-white">SK</span>
+        <span>Somesh Kumar</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+        <a href="#about" class="hover:text-indigo-400 transition-colors">About</a>
+        <a href="#skills" class="hover:text-indigo-400 transition-colors">Skills</a>
+        <a href="#projects" class="hover:text-indigo-400 transition-colors">Projects</a>
+        <a href="#education" class="hover:text-indigo-400 transition-colors">Education</a>
+        <a href="#contact" class="hover:text-indigo-400 transition-colors">Contact</a>
+      </nav>
+      <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 text-sm font-semibold rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white transition-all shadow-lg shadow-indigo-600/20">
+        Get in Touch
+      </a>
+    </div>
+  </header>
+
+  <main class="pt-24 max-w-6xl mx-auto px-6">
+    <!-- Hero Section with Profile Photo Container -->
+    <section id="hero" class="py-16 md:py-24 border-b border-slate-900">
+      <div class="flex flex-col-reverse lg:flex-row items-center justify-between gap-12">
+        
+        <!-- Left: Text content -->
+        <div class="flex flex-col items-start gap-6 max-w-2xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Available for SDE, Full-Stack & Business Analyst Roles
+          </div>
+          <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-tight">
+            Bridging business goals and scalable tech with <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-sky-400 to-emerald-400">Full-Stack Engineering & Business Data Analytics</span>.
+          </h1>
+          <p class="text-lg text-slate-400 leading-relaxed">
+            I'm <strong class="text-slate-200">Derangula Somesh Kumar</strong>, a Computer Science graduate specializing in Python full-stack systems, business analysis, and enterprise data architecture. Skilled at translating stakeholder requirements into data-driven solutions.
+          </p>
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="#projects" class="px-6 py-3 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-semibold transition-all shadow-lg shadow-indigo-600/25 flex items-center gap-2">
+              View Featured Work <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+            <a href="#contact" class="px-6 py-3 rounded-lg border border-slate-700 hover:border-slate-500 text-slate-200 hover:bg-slate-900 font-semibold transition-all">
+              Contact Me
+            </a>
+          </div>
+          <div class="flex flex-wrap items-center gap-x-6 gap-y-2 pt-4 text-slate-400 text-sm">
+            <span class="flex items-center gap-1.5"><i data-lucide="map-pin" class="w-4 h-4 text-slate-500"></i> Bengaluru, Karnataka</span>
+            <a href="mailto:someshkumarderangula@gmail.com" class="hover:text-indigo-400 transition-colors flex items-center gap-1.5"><i data-lucide="mail" class="w-4 h-4 text-slate-500"></i> someshkumarderangula@gmail.com</a>
+            <a href="tel:+916281027588" class="hover:text-indigo-400 transition-colors flex items-center gap-1.5"><i data-lucide="phone" class="w-4 h-4 text-slate-500"></i> +91 6281027588</a>
+          </div>
+          <div class="flex flex-wrap items-center gap-3 text-xs">
+            <a href="https://www.linkedin.com/in/derangula-somesh-kumar-a027aa297" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-sky-500/50 text-slate-300 hover:text-sky-300 transition-colors">
+              <i data-lucide="linkedin" class="w-3.5 h-3.5 text-sky-400"></i> LinkedIn
+            </a>
+            <a href="https://github.com/somesh-dotcom" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-indigo-500/50 text-slate-300 hover:text-indigo-300 transition-colors">
+              <i data-lucide="github" class="w-3.5 h-3.5 text-indigo-400"></i> GitHub
+            </a>
+            <a href="https://www.salesforce.com/trailblazer/someshkumar01" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-emerald-500/50 text-slate-300 hover:text-emerald-300 transition-colors">
+              <i data-lucide="award" class="w-3.5 h-3.5 text-emerald-400"></i> Trailblazer
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Profile Photo Section -->
+        <div class="relative shrink-0 group">
+          <!-- Ambient Glow Effect -->
+          <div class="absolute -inset-1.5 bg-gradient-to-r from-indigo-500 via-sky-500 to-emerald-500 rounded-3xl blur-lg opacity-40 group-hover:opacity-75 transition duration-500"></div>
+          
+          <div class="relative w-64 h-64 sm:w-72 sm:h-72 rounded-2xl overflow-hidden border-2 border-slate-700 bg-slate-900 shadow-2xl flex items-center justify-center">
+            <img 
+              id="user-profile-img"
+              src="IMG_4642.jpg" 
+              alt="Derangula Somesh Kumar" 
+              class="w-full h-full object-cover object-top transition duration-500 group-hover:scale-105"
+              onerror="if (this.src.indexOf('IMG_4642.jpg') !== -1) { this.src='IMG_4642_3.jpg'; } else if (this.src.indexOf('IMG_4642_3.jpg') !== -1) { this.src='profile.jpg'; } else { this.classList.add('hidden'); document.getElementById('avatar-fallback').classList.remove('hidden'); }"
+            />
+            
+            <!-- Fallback if photo is not yet loaded in directory -->
+            <div id="avatar-fallback" class="hidden flex flex-col items-center justify-center p-6 text-center">
+              <div class="w-20 h-20 rounded-full bg-indigo-600/20 border border-indigo-500/30 flex items-center justify-center text-indigo-400 mb-3 font-mono font-bold text-2xl">
+                SK
+              </div>
+              <p class="text-xs text-slate-300 font-medium">Add <code class="text-indigo-400">IMG_4642.jpg</code> or <code class="text-indigo-400">IMG_4642_3.jpg</code></p>
+              <p class="text-[11px] text-slate-500 mt-1">in this directory</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-20 border-b border-slate-900">
+      <div class="flex items-end justify-between mb-10">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-indigo-400 mb-2">Introduction</p>
+          <h2 class="text-3xl font-bold tracking-tight text-white">About Me</h2>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <!-- Main Narrative -->
+        <div class="lg:col-span-2 space-y-5 text-slate-300 text-sm leading-relaxed">
+          <p class="text-base text-slate-200 font-medium leading-relaxed">
+            I am a Computer Science graduate from <strong class="text-white">REVA University</strong> specializing in Python and modern full-stack web engineering, with verified expertise in enterprise business analytics and autonomous AI workflows.
+          </p>
+          <p>
+            With hands-on experience building scalable web architectures using <span class="text-indigo-400 font-medium">React.js, TypeScript, Django REST Framework, and PostgreSQL</span>, I concentrate on solving operational business problems through clean, resilient code. In production-grade deployments like my <strong class="text-slate-100">Assured Contract Farming System</strong>, I designed and built role-based authentication, digital contract workflows, and real-time market price discovery engines.
+          </p>
+          <p>
+            Beyond traditional full-stack engineering, I hold global credentials as a <span class="text-sky-400 font-medium">Salesforce Certified Agentforce Specialist</span> and dual <span class="text-emerald-400 font-medium">Qlik Sense Qualified Data Architect &amp; Business Analyst</span> certifications. This enables me to seamlessly bridge the gap between complex software systems and enterprise stakeholders—translating high-level requirements into scalable data models, low-latency AI agents, and actionable business intelligence dashboards.
+          </p>
+          
+          <div class="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+            <div class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-800 flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg bg-indigo-500/10 text-indigo-400 flex items-center justify-center shrink-0">
+                <i data-lucide="layers" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <strong class="text-white block mb-0.5">Full-Stack Execution</strong>
+                <span class="text-slate-400">Production React, TypeScript, Python & REST API microservices.</span>
+              </div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-slate-900/60 border border-slate-800 flex items-start gap-3">
+              <div class="w-8 h-8 rounded-lg bg-teal-500/10 text-teal-400 flex items-center justify-center shrink-0">
+                <i data-lucide="bar-chart-2" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <strong class="text-white block mb-0.5">Business & Data Acumen</strong>
+                <span class="text-slate-400">ETL pipelines, dimensional data modeling & KPI tracking.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Summary Card -->
+        <div class="p-6 rounded-2xl bg-slate-900/50 border border-slate-800 flex flex-col justify-between">
+          <div>
+            <h3 class="text-base font-semibold text-white mb-4 flex items-center gap-2">
+              <i data-lucide="sparkles" class="w-4 h-4 text-indigo-400"></i> Fast Facts
+            </h3>
+            <ul class="space-y-3.5 text-xs text-slate-300">
+              <li class="flex items-center justify-between border-b border-slate-800/80 pb-2.5">
+                <span class="text-slate-400">Location</span>
+                <span class="font-medium text-white">Bengaluru, Karnataka</span>
+              </li>
+              <li class="flex items-center justify-between border-b border-slate-800/80 pb-2.5">
+                <span class="text-slate-400">Degree</span>
+                <span class="font-medium text-white text-right">B.Tech (CSIT), 2026</span>
+              </li>
+              <li class="flex items-center justify-between border-b border-slate-800/80 pb-2.5">
+                <span class="text-slate-400">Academics</span>
+                <span class="font-mono text-emerald-400 font-semibold">7.5 / 10.0 CGPA</span>
+              </li>
+              <li class="flex items-center justify-between border-b border-slate-800/80 pb-2.5">
+                <span class="text-slate-400">Global Certifications</span>
+                <span class="font-medium text-sky-400 text-right">Salesforce & Qlik Sense</span>
+              </li>
+              <li class="flex items-center justify-between pb-1">
+                <span class="text-slate-400">Core Focus</span>
+                <span class="font-medium text-white">SDE • Full-Stack • BA / BI</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pt-5 mt-4 border-t border-slate-800">
+            <a href="#contact" class="w-full py-2.5 px-4 rounded-lg bg-indigo-600/20 hover:bg-indigo-600/30 text-indigo-300 text-xs font-semibold flex items-center justify-center gap-1.5 border border-indigo-500/30 transition-all">
+              <span>Let's Discuss Opportunities</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 border-b border-slate-900">
+      <div class="flex items-end justify-between mb-12">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-indigo-400 mb-2">Portfolio</p>
+          <h2 class="text-3xl font-bold tracking-tight text-white">Featured Projects</h2>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Project 1: Assured Contract Farming System -->
+        <div class="rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-indigo-500/50 transition-all p-7 flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 text-xs font-semibold rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span> Live Dashboard
+              </span>
+              <a href="https://client-opal-beta-80.vercel.app/dashboard" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white transition-colors" title="Launch Dashboard">
+                <i data-lucide="external-link" class="w-5 h-5"></i>
+              </a>
+            </div>
+            <h3 class="text-2xl font-bold text-white group-hover:text-indigo-300 transition-colors">
+              Assured Contract Farming System
+            </h3>
+            <p class="text-sm font-medium text-indigo-400/90 mb-4">Stable Market Access Platform</p>
+            <p class="text-slate-400 text-sm leading-relaxed mb-6">
+              A comprehensive digital agricultural marketplace connecting farmers directly with institutional buyers. Features authenticated dashboards for Farmer and Buyer personas, market price discovery, proposal negotiation, simulated payment workflows, and multilingual accessibility.
+            </p>
+            <div class="space-y-2 mb-6 text-xs text-slate-300">
+              <div class="flex items-start gap-2">
+                <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400 mt-0.5 shrink-0"></i>
+                <span>Role-based access control (Farmer & Buyer workflows)</span>
+              </div>
+              <div class="flex items-start gap-2">
+                <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400 mt-0.5 shrink-0"></i>
+                <span>Contract generation, digital proposal management & simulated payments</span>
+              </div>
+              <div class="flex items-start gap-2">
+                <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400 mt-0.5 shrink-0"></i>
+                <span>REST API architecture with responsive TypeScript & React frontend</span>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-300">Python</span>
+              <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-300">Django / DRF</span>
+              <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-300">React.js</span>
+              <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-300">TypeScript</span>
+              <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-300">PostgreSQL</span>
+            </div>
+          </div>
+          <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between gap-2">
+            <a href="https://client-opal-beta-80.vercel.app/dashboard" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-emerald-400 hover:text-emerald-300 transition-colors">
+              <i data-lucide="play" class="w-4 h-4"></i> View Live App
+            </a>
+            <span class="text-xs text-slate-500 font-mono truncate">client-opal-beta-80.vercel.app</span>
+          </div>
+        </div>
+
+        <!-- Project 2: Gamified Learning Website -->
+        <div class="rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-indigo-500/50 transition-all p-7 flex flex-col justify-between group">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 text-xs font-semibold rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 flex items-center gap-1.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span> Live Deployment
+              </span>
+              <a href="https://gamified-learning-website-six.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white transition-colors" title="Launch App">
+                <i data-lucide="external-link" class="w-5 h-5"></i>
+              </a>
+            </div>
+            <h3 class="text-2xl font-bold text-white group-hover:text-indigo-300 transition-colors">
+              Gamified Learning Platform
+            </h3>
+            <p class="text-sm font-medium text-indigo-400/90 mb-4">Early Childhood Interactive Education</p>
+            <p class="text-slate-400 text-sm leading-relaxed mb-6">
+              An engaging, interactive quiz game application with level-based progression for learning alphabets, numbers, colors, and shapes through dynamic question rendering and real-time audio feedback.
+            </p>
+            <div class="space-y-2 mb-6 text-xs text-slate-300">
+              <div class="flex items-start gap-2">
+                <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400 mt-0.5 shrink-0"></i>
+                <span>Zustand state management tracking player progress, level unlocks & star rewards</span>
+              </div>
+              <div class="flex items-start gap-2">
+                <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400 mt-0.5 shrink-0"></i>
+                <span>Dynamic quiz engine with answer validation & real-time audio feedback</span>
+              </div>
+              <div class="flex items-start gap-2">
+                <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400 mt-0.5 shrink-0"></i>
+                <span>Scalable level unlock system built on player performance</span>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-300">React.js</span>
+              <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-300">TypeScript</span>
+              <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-300">Zustand</span>
+              <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-300">HTML5</span>
+              <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-300">CSS3</span>
+            </div>
+          </div>
+          <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between gap-2">
+            <a href="https://gamified-learning-website-six.vercel.app/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-emerald-400 hover:text-emerald-300 transition-colors">
+              <i data-lucide="play" class="w-4 h-4"></i> View Live App
+            </a>
+            <span class="text-xs text-slate-500 font-mono truncate">gamified-learning-website-six.vercel.app</span>
+          </div>
+        </div>
+
+        <!-- Project 3: Hotel Room Booking Application -->
+        <div class="rounded-2xl bg-slate-900/60 border border-slate-800 hover:border-indigo-500/50 transition-all p-7 flex flex-col justify-between group md:col-span-2 lg:col-span-1">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 text-xs font-semibold rounded-full bg-indigo-500/10 text-indigo-300 border border-indigo-500/20 flex items-center gap-1.5">
+                <i data-lucide="server" class="w-3.5 h-3.5"></i> Full-Stack Web App
+              </span>
+              <a href="https://github.com/somesh-dotcom" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white transition-colors" title="View GitHub">
+                <i data-lucide="github" class="w-5 h-5"></i>
+              </a>
+            </div>
+            <h3 class="text-2xl font-bold text-white group-hover:text-indigo-300 transition-colors">
+              Hotel Room Booking Application
+            </h3>
+            <p class="text-sm font-medium text-indigo-400/90 mb-4">Hotel Management System</p>
+            <p class="text-slate-400 text-sm leading-relaxed mb-6">
+              A full-stack Hotel Management System engineered using core PHP and MySQL to streamline room reservations, guest workflows, and day-to-day staff operations.
+            </p>
+            <div class="space-y-2 mb-6 text-xs text-slate-300">
+              <div class="flex items-start gap-2">
+                <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400 mt-0.5 shrink-0"></i>
+                <span>Secure user authentication & role-based access control (Admin & Staff)</span>
+              </div>
+              <div class="flex items-start gap-2">
+                <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400 mt-0.5 shrink-0"></i>
+                <span>Normalized MySQL schema for customer data, employee records & complaints</span>
+              </div>
+              <div class="flex items-start gap-2">
+                <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400 mt-0.5 shrink-0"></i>
+                <span>End-to-end reservation lifecycle & room availability tracking</span>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-300">PHP</span>
+              <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-300">MySQL</span>
+              <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-300">JavaScript</span>
+              <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-300">HTML5</span>
+              <span class="px-2.5 py-1 text-xs font-mono rounded bg-slate-800 text-slate-300">CSS3</span>
+            </div>
+          </div>
+          <div class="pt-4 border-t border-slate-800/80 flex items-center justify-between gap-2">
+            <a href="https://github.com/somesh-dotcom" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-indigo-400 hover:text-indigo-300 transition-colors">
+              <i data-lucide="github" class="w-4 h-4"></i> View on GitHub
+            </a>
+            <span class="text-xs text-slate-500 font-mono">PHP • MySQL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="skills" class="py-20 border-b border-slate-900">
+      <p class="text-xs font-bold uppercase tracking-wider text-indigo-400 mb-2">Capabilities</p>
+      <h2 class="text-3xl font-bold tracking-tight text-white mb-10">Technical Toolkit</h2>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="p-6 rounded-xl bg-slate-900/40 border border-slate-800">
+          <div class="w-10 h-10 rounded-lg bg-indigo-500/10 text-indigo-400 flex items-center justify-center mb-4">
+            <i data-lucide="code-2" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-base font-semibold text-white mb-3">Programming Languages</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">Python</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">Java</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">C</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">SQL</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">JavaScript</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">TypeScript</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">PHP</span>
+          </div>
+        </div>
+
+        <div class="p-6 rounded-xl bg-slate-900/40 border border-slate-800">
+          <div class="w-10 h-10 rounded-lg bg-sky-500/10 text-sky-400 flex items-center justify-center mb-4">
+            <i data-lucide="layers" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-base font-semibold text-white mb-3">Backend & APIs</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">Django</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">Django REST Framework</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">Node.js</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">Express.js</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">RESTful APIs</span>
+          </div>
+        </div>
+
+        <div class="p-6 rounded-xl bg-slate-900/40 border border-slate-800">
+          <div class="w-10 h-10 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center mb-4">
+            <i data-lucide="layout" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-base font-semibold text-white mb-3">Frontend Development</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">React.js</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">Zustand</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">HTML5</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">CSS3</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">Tailwind CSS</span>
+            <span class="px-2.5 py-1 text-slate-300 text-xs font-medium rounded bg-slate-800/80">Responsive UI</span>
+          </div>
+        </div>
+
+        <div class="p-6 rounded-xl bg-slate-900/40 border border-slate-800">
+          <div class="w-10 h-10 rounded-lg bg-purple-500/10 text-purple-400 flex items-center justify-center mb-4">
+            <i data-lucide="database" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-base font-semibold text-white mb-3">Databases & Tools</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">PostgreSQL</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">MySQL</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">Git & GitHub</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">Microsoft Excel</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">VS Code</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">Jupyter Notebook</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">VMware</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-emerald-300">Qlik Sense (ETL & Data Modeling)</span>
+          </div>
+        </div>
+
+        <div class="p-6 rounded-xl bg-slate-900/40 border border-slate-800">
+          <div class="w-10 h-10 rounded-lg bg-teal-500/10 text-teal-400 flex items-center justify-center mb-4">
+            <i data-lucide="line-chart" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-base font-semibold text-white mb-3">Business Analysis & BI</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-teal-300">Requirements Gathering</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">Business Process Modeling</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">Gap & Workflow Analysis</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-teal-300">Data Storytelling & BI</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">Stakeholder Communication</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">KPI Tracking & Dashboards</span>
+          </div>
+        </div>
+        <div class="p-6 rounded-xl bg-slate-900/40 border border-slate-800">
+          <div class="w-10 h-10 rounded-lg bg-amber-500/10 text-amber-400 flex items-center justify-center mb-4">
+            <i data-lucide="cpu" class="w-5 h-5"></i>
+          </div>
+          <h3 class="text-base font-semibold text-white mb-3">Core Computer Science & Fundamentals</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">Data Structures & Algorithms</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">Object-Oriented Programming (OOP)</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">Database Management Systems (DBMS)</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">Operating Systems</span>
+            <span class="px-2.5 py-1 text-xs font-medium rounded bg-slate-800/80 text-slate-300">Computer Networks</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section id="education" class="py-20 border-b border-slate-900">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-indigo-400 mb-2">Academics</p>
+          <h2 class="text-3xl font-bold tracking-tight text-white mb-8">Education</h2>
+          <div class="space-y-6">
+            <div class="border-l-2 border-indigo-500/40 pl-4">
+              <span class="text-xs font-mono text-indigo-400">2022 - 2026</span>
+              <h4 class="text-lg font-semibold text-white">B.Tech in Computer Science & Information Technology</h4>
+              <p class="text-sm text-slate-400">REVA University, Bengaluru</p>
+              <p class="text-xs text-slate-500 mt-1 font-mono">CGPA: 7.5 / 10.0</p>
+            </div>
+            <div class="border-l-2 border-slate-800 pl-4">
+              <span class="text-xs font-mono text-slate-400">2020 - 2022</span>
+              <h4 class="text-lg font-semibold text-white">Intermediate (MPC)</h4>
+              <p class="text-sm text-slate-400">Narayana Junior College</p>
+            </div>
+            <div class="border-l-2 border-slate-800 pl-4">
+              <span class="text-xs font-mono text-slate-400">2019 - 2020</span>
+              <h4 class="text-lg font-semibold text-white">Secondary School Certificate (SSC)</h4>
+              <p class="text-sm text-slate-400">Keshava Reddy School, Andhra Pradesh</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-indigo-400 mb-2">Credentials</p>
+          <h2 class="text-3xl font-bold tracking-tight text-white mb-8">Certifications</h2>
+          <div class="space-y-4">
+            <div class="p-6 rounded-xl bg-slate-900/40 border border-slate-800 hover:border-sky-500/40 transition-all flex flex-col sm:flex-row items-start gap-4 group">
+              <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-xl bg-blue-500/10 border border-blue-500/20 p-2 flex items-center justify-center shrink-0 shadow-lg shadow-blue-500/10 overflow-hidden">
+                <img 
+                  src="Cert7188618_AgentforceSpecialist_20251215.png" 
+                  alt="Salesforce Certified Agentforce Specialist" 
+                  class="w-full h-full object-contain"
+                  onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+                />
+                <i data-lucide="award" class="hidden w-8 h-8 text-sky-400"></i>
+              </div>
+              <div class="flex-1 w-full">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                  <div class="flex items-center gap-2.5">
+                    <h4 class="text-base font-semibold text-white group-hover:text-sky-300 transition-colors">Salesforce Certified Agentforce Specialist</h4>
+                    <span class="px-2 py-0.5 text-[10px] font-bold tracking-wide uppercase rounded bg-sky-500/20 text-sky-300 border border-sky-500/30">Active • Dec 2025</span>
+                  </div>
+                  <div class="flex items-center gap-3">
+                    <a href="https://sforce.co/verifycerts" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-emerald-400 hover:text-emerald-300 transition-colors" title="Verify on Salesforce">
+                      <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+                      <span>Verify Cert</span>
+                    </a>
+                    <a href="https://www.salesforce.com/trailblazer/someshkumar01" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-semibold text-sky-400 hover:text-sky-300 transition-colors">
+                      <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                      <span>Trailblazer</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-400 font-mono mb-2.5">
+                  <span>Salesforce Trailhead</span>
+                  <span>•</span>
+                  <span>Credential ID: <strong class="text-slate-200">7188618</strong></span>
+                  <span>•</span>
+                  <span>Verified: <strong class="text-emerald-400">Dec 15, 2025</strong></span>
+                  <span>•</span>
+                  <span>REVA Univ Roll: <strong class="text-slate-200">R22EJ150</strong></span>
+                </div>
+                <p class="text-xs text-slate-300 leading-relaxed mb-3">
+                  Validated proficiency in architecting and deploying autonomous enterprise AI agents using agentic AI principles. Completed hands-on implementations including Customer Service Agent with &lt;2s response latency, Data Cloud query optimization and caching, hierarchical multi-agent supervisor systems, A/B prompt testing (few-shot / CoT), and staged production rollouts with strict RBAC security.
+                </p>
+                <div class="flex flex-wrap gap-1.5 mb-3">
+                  <span class="px-2.5 py-1 text-[11px] rounded bg-slate-800/90 text-sky-300 border border-slate-700/60 font-mono">Agentforce & Agent Builder</span>
+                  <span class="px-2.5 py-1 text-[11px] rounded bg-slate-800/90 text-slate-300 border border-slate-700/60 font-mono">Prompt Engineering (Few-Shot / CoT)</span>
+                  <span class="px-2.5 py-1 text-[11px] rounded bg-slate-800/90 text-slate-300 border border-slate-700/60 font-mono">Data Cloud & Unified Profiles</span>
+                  <span class="px-2.5 py-1 text-[11px] rounded bg-slate-800/90 text-slate-300 border border-slate-700/60 font-mono">Multi-Agent Orchestration</span>
+                  <span class="px-2.5 py-1 text-[11px] rounded bg-slate-800/90 text-slate-300 border border-slate-700/60 font-mono">Enterprise Security & RBAC</span>
+                </div>
+                <div class="p-3 rounded-lg bg-slate-950/60 border border-slate-800/80 text-[11px] text-slate-400 flex flex-col gap-1">
+                  <span class="font-semibold text-slate-300">Hands-on Implemented Modules:</span>
+                  <span>1. <strong>Customer Service Agent:</strong> Knowledge base integration & escalation handling (&lt;2s response).</span>
+                  <span>2. <strong>Data Cloud Integration:</strong> Unified profiles, real-time sync, and query latency caching.</span>
+                  <span>3. <strong>Multi-Agent Ecosystem:</strong> Hierarchical Inquiry, Sales, and Service agents coordinated by supervisor.</span>
+                </div>
+              </div>
+            </div>
+                        <!-- Qlik Sense Data Architect Qualification Card -->
+            <div class="p-6 rounded-xl bg-slate-900/40 border border-slate-800 hover:border-emerald-500/40 transition-all flex flex-col sm:flex-row items-start gap-4 group">
+              <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-xl bg-emerald-500/10 border border-emerald-500/20 p-2 flex items-center justify-center shrink-0 shadow-lg shadow-emerald-500/10 overflow-hidden">
+                <img 
+                  src="qlik-sense-data-architect-qualification-2025.png" 
+                  alt="Qlik Sense Data Architect 2025" 
+                  class="w-full h-full object-contain"
+                  onerror="this.onerror=null; this.src='https://raw.githubusercontent.com/qlik-oss/logos/master/qlik/Qlik_Logo_RGB.png';"
+                />
+              </div>
+              <div class="flex-1 w-full">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                  <div class="flex items-center gap-2.5">
+                    <h4 class="text-base font-semibold text-white group-hover:text-emerald-300 transition-colors">Qlik Sense Qualification Exam – Data Architect 2025</h4>
+                    <span class="px-2 py-0.5 text-[10px] font-bold tracking-wide uppercase rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Verified • Apr 2026</span>
+                  </div>
+                </div>
+                <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-400 font-mono mb-2.5">
+                  <span>Qlik Continuous Classroom</span>
+                  <span>•</span>
+                  <span>Completion ID: <strong class="text-slate-200">411820290</strong></span>
+                  <span>•</span>
+                  <span>Date: <strong class="text-emerald-400">April 21, 2026</strong></span>
+                  <span>•</span>
+                  <span>Course Code: <strong class="text-slate-200">B22F0802</strong></span>
+                </div>
+                <p class="text-xs text-slate-300 leading-relaxed mb-3">
+                  Validated expertise in end-to-end data architecture and backend business intelligence workflows. Proficient in designing robust ETL pipelines, Data Load Editor advanced scripting and debugging, dimensional data modeling (Star schemas), performance optimization using QVD files, and data governance via Section Access security.
+                </p>
+                <div class="flex flex-wrap gap-1.5 mb-3">
+                  <span class="px-2.5 py-1 text-[11px] rounded bg-slate-800/90 text-emerald-300 border border-slate-700/60 font-mono">Qlik Sense & Data Load Editor</span>
+                  <span class="px-2.5 py-1 text-[11px] rounded bg-slate-800/90 text-slate-300 border border-slate-700/60 font-mono">ETL Architecture</span>
+                  <span class="px-2.5 py-1 text-[11px] rounded bg-slate-800/90 text-slate-300 border border-slate-700/60 font-mono">Data Modeling & Star Schema</span>
+                  <span class="px-2.5 py-1 text-[11px] rounded bg-slate-800/90 text-slate-300 border border-slate-700/60 font-mono">QVD Performance Optimization</span>
+                  <span class="px-2.5 py-1 text-[11px] rounded bg-slate-800/90 text-slate-300 border border-slate-700/60 font-mono">Section Access Security</span>
+                </div>
+                <div class="p-3 rounded-lg bg-slate-950/60 border border-slate-800/80 text-[11px] text-slate-400 flex flex-col gap-1">
+                  <span class="font-semibold text-slate-300">Core Technical Capabilities:</span>
+                  <span>1. <strong>Multi-Source Connectivity:</strong> Ingesting & harmonizing datasets across relational DBs, cloud platforms, and flat files.</span>
+                  <span>2. <strong>Load Scripting & Transformation:</strong> Cleaning, synthetic key resolution, mapping tables, and data validation routines.</span>
+                  <span>3. <strong>Optimized QVD Layers:</strong> Reducing load latency and establishing reusable, scalable analytics data architectures.</span>
+                </div>
+              </div>
+            </div>
+            <!-- Qlik Sense Business Analyst Qualification Card -->
+            <div class="p-6 rounded-xl bg-slate-900/40 border border-slate-800 hover:border-teal-500/40 transition-all flex flex-col sm:flex-row items-start gap-4 group">
+              <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-xl bg-teal-500/10 border border-teal-500/20 p-1.5 flex items-center justify-center shrink-0 shadow-lg shadow-teal-500/10 overflow-hidden bg-white">
+                <img 
+                  src="qlik-sense-business-analyst-badge-2025.png" 
+                  alt="Qlik Sense Business Analyst 2025" 
+                  class="w-full h-full object-contain"
+                />
+              </div>
+              <div class="flex-1 w-full">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                  <div class="flex items-center gap-2.5">
+                    <h4 class="text-base font-semibold text-white group-hover:text-teal-300 transition-colors">Qlik Sense Qualification Exam – Business Analyst 2025</h4>
+                    <span class="px-2 py-0.5 text-[10px] font-bold tracking-wide uppercase rounded bg-teal-500/20 text-teal-300 border border-teal-500/30">Verified • Apr 2026</span>
+                  </div>
+                  <a href="qlik-sense-business-analyst-qualification-2025.png" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-teal-400 hover:text-teal-300 transition-colors" title="View Certificate">
+                    <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+                    <span>View Certificate</span>
+                    <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                  </a>
+                </div>
+                <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-400 font-mono mb-2.5">
+                  <span>Qlik Continuous Classroom</span>
+                  <span>•</span>
+                  <span>Completion ID: <strong class="text-slate-200">412126140</strong></span>
+                  <span>•</span>
+                  <span>Date: <strong class="text-teal-400">April 24, 2026</strong></span>
+                  <span>•</span>
+                  <span>Score: <strong class="text-slate-200">70</strong></span>
+                  <span>•</span>
+                  <span>Course Code: <strong class="text-slate-200">B22CI0802</strong></span>
+                </div>
+                <p class="text-xs text-slate-300 leading-relaxed mb-3">
+                  Validated proficiency across the full Qlik Sense Business Analyst workflow—from stakeholder requirements elicitation and As-Is/To-Be process modeling to interactive KPI dashboards, visual data storytelling, and solution evaluation.
+                </p>
+                <div class="flex flex-wrap gap-1.5 mb-3">
+                  <span class="px-2.5 py-1 text-[11px] rounded bg-slate-800/90 text-teal-300 border border-slate-700/60 font-mono">Requirements &amp; BPMN</span>
+                  <span class="px-2.5 py-1 text-[11px] rounded bg-slate-800/90 text-slate-300 border border-slate-700/60 font-mono">KPI Dashboards</span>
+                  <span class="px-2.5 py-1 text-[11px] rounded bg-slate-800/90 text-slate-300 border border-slate-700/60 font-mono">Data Storytelling</span>
+                  <span class="px-2.5 py-1 text-[11px] rounded bg-slate-800/90 text-slate-300 border border-slate-700/60 font-mono">Solution Evaluation</span>
+                  <span class="px-2.5 py-1 text-[11px] rounded bg-slate-800/90 text-slate-300 border border-slate-700/60 font-mono">Stakeholder Alignment</span>
+                </div>
+                <div class="p-3 rounded-lg bg-slate-950/60 border border-slate-800/80 text-[11px] text-slate-400 flex flex-col gap-1">
+                  <span class="font-semibold text-slate-300">Core Business Analysis Workflow:</span>
+                  <span>1. <strong>Requirements &amp; Process Modeling:</strong> Stakeholder elicitation, use cases/user stories, As-Is &amp; To-Be BPMN mapping, and gap analysis.</span>
+                  <span>2. <strong>Data Analysis &amp; Solution Design:</strong> Data cleaning/validation, requirements traceability, and aligning solution architecture with business goals.</span>
+                  <span>3. <strong>Visualization &amp; Solution Evaluation:</strong> Interactive Qlik Sense dashboards, insight delivery, and continuous effectiveness measurement.</span>
+                </div>
+              </div>
+            </div>
+            <!-- Infosys Springboard DSA Certification -->
+            <div class="p-6 rounded-xl bg-slate-900/40 border border-slate-800 hover:border-emerald-500/40 transition-all flex flex-col sm:flex-row items-start gap-4 group">
+              <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-xl bg-emerald-500/10 border border-emerald-500/20 p-2 flex items-center justify-center shrink-0 shadow-lg shadow-emerald-500/10 overflow-hidden">
+                <i data-lucide="award" class="w-8 h-8 text-emerald-400"></i>
+              </div>
+              <div class="flex-1 w-full">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                  <div class="flex items-center gap-2.5">
+                    <h4 class="text-base font-semibold text-white group-hover:text-emerald-300 transition-colors">Data Structures and Algorithms using Python</h4>
+                    <span class="px-2 py-0.5 text-[10px] font-bold tracking-wide uppercase rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">Verified</span>
+                  </div>
+                  <a href="https://infyspringboard.onwingspan.com/web/en/app/profile/competency/certificate" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-400 hover:text-emerald-300 transition-colors" title="Verify Certificate on Infosys Springboard">
+                    <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+                    <span>Verify Certificate</span>
+                    <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                  </a>
+                </div>
+                <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-400 font-mono mb-2.5">
+                  <span>Infosys Springboard</span>
+                  <span>•</span>
+                  <span>Domain: <strong class="text-slate-200">Algorithms & Problem Solving</strong></span>
+                  <span>•</span>
+                  <span>Platform: <strong class="text-slate-200">Wingspan</strong></span>
+                </div>
+                <p class="text-xs text-slate-300 leading-relaxed mb-3">
+                  Comprehensive assessment and certification covering fundamental and advanced data structures (arrays, linked lists, stacks, queues, trees, graphs) and algorithmic design paradigms (sorting, searching, recursion, and dynamic programming) implemented in Python.
+                </p>
+                <div class="flex flex-wrap gap-1.5">
+                  <span class="px-2.5 py-1 text-[11px] rounded bg-slate-800/90 text-emerald-300 border border-slate-700/60 font-mono">Python DSA</span>
+                  <span class="px-2.5 py-1 text-[11px] rounded bg-slate-800/90 text-slate-300 border border-slate-700/60 font-mono">Algorithm Optimization</span>
+                  <span class="px-2.5 py-1 text-[11px] rounded bg-slate-800/90 text-slate-300 border border-slate-700/60 font-mono">Time & Space Complexity</span>
+                  <span class="px-2.5 py-1 text-[11px] rounded bg-slate-800/90 text-slate-300 border border-slate-700/60 font-mono">Dynamic Programming</span>
+                  <span class="px-2.5 py-1 text-[11px] rounded bg-slate-800/90 text-slate-300 border border-slate-700/60 font-mono">Graph & Tree Traversal</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20">
+      <div class="max-w-2xl mx-auto text-center">
+        <p class="text-xs font-bold uppercase tracking-wider text-indigo-400 mb-2">Let's Connect</p>
+        <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white mb-4">Get In Touch</h2>
+        <p class="text-slate-400 mb-8 leading-relaxed">
+          I am actively seeking software engineering, full-stack developer, and business analyst opportunities. Feel free to connect via email, phone, or LinkedIn.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-6">
+          <a href="mailto:someshkumarderangula@gmail.com" class="w-full sm:w-auto px-6 py-3.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-semibold transition-all flex items-center justify-center gap-2 shadow-lg shadow-indigo-600/20">
+            <i data-lucide="mail" class="w-4 h-4"></i> someshkumarderangula@gmail.com
+          </a>
+          <a href="tel:+916281027588" class="w-full sm:w-auto px-6 py-3.5 rounded-lg border border-slate-800 hover:border-slate-700 bg-slate-900/80 text-slate-200 font-semibold transition-all flex items-center justify-center gap-2">
+            <i data-lucide="phone" class="w-4 h-4"></i> +91 6281027588
+          </a>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-3 text-xs">
+          <a href="https://www.linkedin.com/in/derangula-somesh-kumar-a027aa297" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-slate-900 border border-slate-800 hover:border-sky-500/50 text-slate-300 hover:text-sky-300 transition-colors">
+            <i data-lucide="linkedin" class="w-4 h-4 text-sky-400"></i> LinkedIn
+          </a>
+          <a href="https://github.com/somesh-dotcom" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-slate-900 border border-slate-800 hover:border-indigo-500/50 text-slate-300 hover:text-indigo-300 transition-colors">
+            <i data-lucide="github" class="w-4 h-4 text-indigo-400"></i> GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-900 py-8 text-center text-xs text-slate-500">
+    <p>© 2026 Derangula Somesh Kumar. All rights reserved.</p>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
